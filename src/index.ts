@@ -1,5 +1,5 @@
 // kobek: wildcard scan
-export const VERSION = "0.3.0";
+export const VERSION = "0.3.1";
 
 export function run(argv: string[]): number {
   if (argv.length === 0) {
@@ -8,3 +8,5 @@ export function run(argv: string[]): number {
   }
   return 0;
 }
+
+// step 1: internal refactor, no change to output
